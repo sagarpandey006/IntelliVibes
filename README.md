@@ -7,16 +7,13 @@
 ## 🌐 Project Links
 
 * 🎨 **Frontend Repository**
-  👉 https://github.com/Kunwar-awadhiya/IntelliVibes
+  👉 https://github.com/sagarpandey006/IntelliVibes
 
 * ⚙️ **Backend Repository**
-  👉 https://github.com/Kunwar-awadhiya/IntelliVibes-B
+  👉 https://github.com/sagarpandey006/IntelliVibes-backend
 
 * 🧩 **Chrome Extension Repository**
-  👉 https://github.com/Kunwar-awadhiya/IntelliVibes-Extension
-
-* 🧩 **Live Link**
-  👉 https://drive.google.com/file/d/1r7Uefy5NWLGNr0wc4iZut1SO2a5ymN7m/view?usp=sharing
+  👉 https://github.com/sagarpandey006/IntelliVibes-extension
 
 
 ---
@@ -100,9 +97,9 @@ Chrome Extension (User Interaction Layer)
 ### 1️⃣ Clone Repositories
 
 ```bash
-git clone https://github.com/Kunwar-awadhiya/IntelliVibes
-git clone https://github.com/Kunwar-awadhiya/IntelliVibes-B
-git clone https://github.com/Kunwar-awadhiya/IntelliVibes-Extension
+git clone https://github.com/sagarpandey006/IntelliVibes
+git clone https://github.com/sagarpandey006/IntelliVibes-backend
+git clone https://github.com/sagarpandey006/IntelliVibes-extension
 ```
 
 ---
